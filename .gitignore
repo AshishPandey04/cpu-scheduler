@@ -1,0 +1,5 @@
+*.exe
+gantt_report.html
+*.o
+*.obj
+*.out
