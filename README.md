@@ -129,6 +129,3 @@ Open it in your browser to see charts and stats.
 
 ---
 
-## License
-
-This project is for educational use. Add your preferred license if needed.
